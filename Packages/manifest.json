@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "com.ptc.vuforia.engine": "file:com.ptc.vuforia.engine-11.4.4.tgz",
     "com.unity.feature.development": "1.0.2",
     "com.unity.ide.rider": "3.0.40",
     "com.unity.inputsystem": "1.19.0",
@@ -11,8 +12,6 @@
     "com.unity.xr.arkit": "6.5.0",
     "com.unity.xr.interaction.toolkit": "3.5.1",
     "com.unity.xr.management": "4.6.0",
-    "com.unity.ai.assistant": "2.9.0-pre.2",
-    "com.unity.ai.inference": "2.3.0",
     "com.unity.pipeline": "0.5.0-exp.1"
   }
 }

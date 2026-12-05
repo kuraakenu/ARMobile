@@ -1,0 +1,21 @@
+.app { flex-grow: 1; justify-content: space-between; color: rgb(239, 246, 246); }
+.opaque { background-color: rgb(13, 24, 36); }
+.header { flex-direction: row; align-items: center; justify-content: space-between; padding: 15px 20px 10px 20px; background-color: rgba(13, 24, 36, .96); }
+.brand { font-size: 22px; -unity-font-style: bold; color: rgb(245, 249, 248); }
+.body, .sheet { padding: 16px 20px 20px 20px; }
+.body { flex-grow: 1; padding-top: 28px; }
+.sheet { flex-grow: 0; flex-shrink: 1; max-height: 58%; background-color: rgba(13, 24, 36, .96); border-top-left-radius: 18px; border-top-right-radius: 18px; }
+.eyebrow { font-size: 11px; letter-spacing: 1px; color: rgb(143, 222, 180); -unity-font-style: bold; margin-bottom: 8px; }
+.title { font-size: 29px; -unity-font-style: bold; white-space: normal; color: white; margin-bottom: 6px; }
+.copy, .note { font-size: 15px; white-space: normal; color: rgb(209, 223, 226); margin-bottom: 10px; }
+.note { color: rgb(150, 223, 188); margin-top: 6px; }
+Button { min-height: 42px; margin: 4px 0 4px 0; padding: 7px 12px; border-width: 0; border-radius: 8px; font-size: 15px; white-space: normal; }
+.primary { background-color: rgb(146, 231, 180); color: rgb(13, 36, 30); -unity-font-style: bold; }
+.secondary, .chip { background-color: rgb(36, 54, 69); color: white; }
+.link { color: rgb(150, 223, 188); background-color: rgba(0, 0, 0, 0); }
+.choices { flex-direction: row; flex-wrap: wrap; }
+.chip { margin-right: 5px; font-size: 13px; min-height: 36px; }
+.rooms { margin-top: 12px; }
+TextField { flex-direction: column; align-items: stretch; margin: 5px 0; }
+TextField Label { color: rgb(209, 223, 226); font-size: 14px; margin-bottom: 5px; }
+TextField .unity-text-input { padding: 10px; color: rgb(18, 32, 41); background-color: rgb(231, 240, 238); border-radius: 6px; }

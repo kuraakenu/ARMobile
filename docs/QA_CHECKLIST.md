@@ -1,5 +1,37 @@
-# Checklist QA dan Dokumentasi
+# QA navigasi empat lantai
 
+Jalankan PattigatorTests untuk lima skenario lintas lantai pada mode lift dan tangga, satu rute dalam lantai, jangkauan tujuan, dan perubahan posisi. Periksa di HP bahwa denah tiap lantai menunjukkan segmen yang benar. Pada empat lokasi pemasangan, uji identitas marker, arah panah setelah kalibrasi, kehilangan tracking, dan kedatangan. Catat perangkat dan hasil survei setiap konektor sebelum penggunaan lapangan.
+
+## Arsip prototipe empat marker
+
+Gunakan scene Pattigator dan data simulasi. Catat versi APK, model HP, versi Android, kondisi cahaya, hasil aktual dan bukti setiap uji. Kolom kosong berarti pengujian perangkat masih terbuka.
+
+| ID laporan | Uji pada perangkat | Hasil yang diharapkan | Hasil aktual / bukti |
+|---|---|---|---|
+| T-01 | Setujui izin kamera | Kamera aktif dan siap membaca poster | |
+| T-02 | Pindai Tangga utara | Nama titik sesuai poster | |
+| T-03 | Tunjukkan gambar lain | Posisi baru tidak ditetapkan dan petunjuk pindai tersedia | |
+| T-04 | Cari dan pilih Ruang 3.2 | Jalur melalui Simpang koridor, panah dan jarak muncul | |
+| T-05 | Ganti tujuan ke Ruang 3.1 | Rute dan arah dihitung dari posisi terakhir | |
+| T-06 | Tolak izin kamera | Muncul penjelasan, percobaan ulang, dan akses ke pengaturan Android | |
+| T-07 | Ketuk label atau tombol informasi | Nama ruang, lantai, arah dan jarak tiap langkah tampil | |
+| T-08 | Ikuti panah dan pindai simpang | Titik berikutnya dan jarak tersisa diperbarui | |
+| T-09 | Pindai titik lain di sepanjang rute | Arah dihitung dari titik yang baru dikenali | |
+| T-10 | Pindai tanpa memilih tujuan | Aplikasi meminta pilihan ruang | |
+| T-11 | Pindai marker ruang tujuan | Tanda tiba muncul dan pengguna bisa mengganti tujuan | |
+| T-12 | Buka Bantuan saat kehilangan arah | Petunjuk mengarahkan pengguna ke poster terdekat | |
+| T-13 | Tutup atau keluarkan poster dari bingkai | Objek AR tersembunyi dan muncul pesan pindai kembali | |
+| T-14 | Dari Tangga utara pilih Ruang 3.2 | Dijkstra memilih 25 m melalui simpang dibanding jalur langsung 36 m | |
+
+Uji marker pada beberapa jarak, sudut, tingkat cahaya, dan kondisi terhalang. Catat keberhasilan deteksi, waktu sampai dikenali dan kestabilan arah. Ulangi setelah aplikasi kembali dari latar belakang. Uji izin lokasi perkiraan secara terpisah dari izin kamera.
+
+Untuk uji kebergunaan menurut laporan, gunakan data dan poster yang sudah disurvei di gedung. Tetapkan ambang SUS sebelum pengujian. Catat jumlah peserta yang berhasil tiba, waktu tempuh, kesulitan yang diamati, dan skor SUS. Hasil latihan manual hanya menguji alur antarmuka.
+
+## Verifikasi pengembangan
+
+Enam tes Pattigator mencakup keberadaan gambar, masukan marker, rute berbobot, hilang dan pindai ulang, perubahan tujuan, kedatangan, dan graf terputus. Pada pemeriksaan lokal, enam tes navigasi dan sembilan tes logika lama lulus melalui Mono/NUnit. Build Unity berhenti pada validasi lisensi Editor (kode 198), sebelum proses pembuatan APK.
+
+## Arsip QA eksperimen deteksi bidang
 ## A. Logic offline
 
 - [ ] Semua test `LogicTests` lulus di Test Runner mode EditMode.

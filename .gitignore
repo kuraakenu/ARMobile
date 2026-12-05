@@ -79,6 +79,9 @@ sysinfo.txt
 mono_crash.*
 
 # Builds
+/Packages/com.ptc.vuforia.engine-*.tgz
+**/VuforiaConfiguration.asset
+**/VuforiaConfiguration.asset.meta
 *.apk
 *.aab
 *.unitypackage
